@@ -1,0 +1,11 @@
+Route State,Total_Shipments,Average_Lead_Time,Lead_Time_Variability,Min_Lead_Time,Max_Lead_Time,Delayed_Orders,Total_Sales,Total_Gross_Profit,Delay_Frequency_Pct,Route_Efficiency_Score
+Wicked Choccy's -> New Mexico,17,1488.88,226.43,909,1641,11,229.5,149.26,64.71,20.8
+Lot's O' Nuts -> Iowa,16,1479.0,187.51,1270,1641,10,227.87,157.47,62.5,22.15
+Secret Factory -> Washington,11,1472.36,190.5,1270,1641,7,351.25,175.85,63.64,23.05
+Lot's O' Nuts -> New Mexico,18,1456.94,258.26,909,1642,13,260.71,179.41,72.22,25.14
+Wicked Choccy's -> Manitoba,10,1455.6,192.9,1271,1639,5,120.25,78.27,50.0,25.33
+Lot's O' Nuts -> Connecticut,47,1420.55,249.39,906,1641,24,523.59,362.29,51.06,30.09
+Wicked Choccy's -> Iowa,14,1403.79,272.0,909,1641,8,172.5,112.5,57.14,32.37
+Wicked Choccy's -> Indiana,54,1402.46,257.77,904,1642,29,708.25,461.31,53.7,32.55
+Wicked Choccy's -> Tennessee,67,1393.76,241.36,908,1641,39,915.75,596.21,58.21,33.73
+Lot's O' Nuts -> Tennessee,109,1390.96,257.72,906,1642,59,1361.56,941.76,54.13,34.11

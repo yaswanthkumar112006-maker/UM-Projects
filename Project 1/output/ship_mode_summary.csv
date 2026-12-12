@@ -1,0 +1,5 @@
+Ship Mode,Total_Shipments,Average_Lead_Time,Lead_Time_Variability,Delay_Frequency_Pct,Total_Sales,Total_Cost,Total_Gross_Profit,Avg_Profit_Per_Shipment
+Standard Class,6120,1314.33,262.4,46.83,85490.35,29065.89,56424.46,9.22
+Second Class,1979,1323.85,261.81,33.96,27860.22,9553.7,18306.52,9.25
+Same Day,547,1333.44,253.81,34.37,7113.67,2412.94,4700.73,8.59
+First Class,1548,1338.28,265.63,37.21,21319.39,7308.3,14011.09,9.05

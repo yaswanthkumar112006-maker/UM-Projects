@@ -1,0 +1,5 @@
+Region,Total_Shipments,Average_Lead_Time,Lead_Time_Variability,Delay_Frequency_Pct,Total_Sales,Total_Gross_Profit,Is_Bottleneck
+Interior,2335,1323.09,262.69,42.06,32037.6,21282.49,False
+Atlantic,2986,1322.75,256.54,41.16,41197.24,26973.7,True
+Pacific,3253,1322.19,266.47,43.71,46301.53,30485.94,True
+Gulf,1620,1311.37,264.73,41.3,22247.26,14700.67,False
